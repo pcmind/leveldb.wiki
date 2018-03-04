@@ -21,6 +21,7 @@ For parity with Google Leveldb:
 * [x] Add LRU block cache
 * [x] Fix compaction issues
 * [x] Add more fine grained locking, improve concurrent read/write 
+* [ ] Should run correctly on all platforms: Android, Windows, Linux, Mac, Solaris
 * [ ] Improve exception handling - ongoing
 * [ ] Make file cleanup predictable without relying on GC - Ongoing
 * [ ] Make CRC check possible and port fault tests
