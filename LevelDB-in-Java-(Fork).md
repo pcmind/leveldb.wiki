@@ -2,7 +2,7 @@
 
 # LevelDB port in Java (fork of [dain/leveldb](/dain/leveldb))
 
-This is a fork of [dain/leveldb](/dain/leveldb) maintaining the original project goal: a feature complete implementation that is within 10% of the performance of the C++ original and produces byte-for-byte exact copies of the C++ code.
+This is a fork of [dain/leveldb](/dain/leveldb) maintaining the original project goal: "a feature complete implementation that is within 10% of the performance of the C++ original and produces byte-for-byte exact copies of the C++ code".
 
 ## Why a new fork?
 The original [googl/leveldb](/google/leveldb) is fabulous and I want to have a good port of it to Java and be able to use it on any platform(no JNI). I found [/dain/leveldb](/dain/leveldb) had already a lot of work in that direction but was lacking some features and some issues to resolve. It has (almost) no activity and tickets/pull request have no response. I did try to contact original author without success. Bugs and missing features led me to make my own branch. 
