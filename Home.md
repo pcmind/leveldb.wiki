@@ -16,16 +16,16 @@ For parity with Google Leveldb:
 * [x] Fix multiple issues found in original fork source 
 * [ ] Port all missing unit tests - Ongoing
 * [x] Refactor file access to simplify testing and reduce code duplication.
-* [x] Manage snapshot by number and not by full GC root object
+* [x] Manage snapshot by reference counting and not with GC
 * [x] Add bloom filters
 * [x] Add LRU block cache
 * [x] Fix compaction issues
 * [x] Add more fine grained locking, improve concurrent read/write 
 * [ ] Should run correctly on all platforms: Android, Windows, Linux, Mac, Solaris
 * [ ] Improve exception handling - ongoing
-* [ ] Make file cleanup predictable without relying on GC - Ongoing
-* [ ] Make CRC check possible and port fault tests
-* [ ] Reverse iterator
+* [x] Make file usage management predictable without relying on GC and cleanup thread pool. (This was the cause of many out of memory)
+* [x] Make CRC check possible and port fault tests
+* [x] Reverse iterator
 
 Diverge in some aspect to improve performance in Java world
 * [ ] Enable to usage of other CRC implementation like java.util.zip.CRC32 (much faster on DirectBuffer)
