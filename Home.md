@@ -26,7 +26,7 @@ For parity with Google Leveldb and additionaly to [dain/leveldb](/dain/leveldb) 
 * [x] Improve exception handling - ongoing
 * [x] Make CRC check possible and port fault tests
 * [x] Reverse iterator
-* [ ] Fully In memory DB (memenv)
+* [x] Fully In memory DB (memenv)
 * [ ] Fault injection test
 * [ ] Recovery tool
 
@@ -35,5 +35,5 @@ Diverge in some aspect to improve performance in Java world
 * [ ] Additional setting for large database like configurable file size per level
 * [ ] Prefix iterator 
 
-Maintaining performance: Some preference loss is expected over [/dain/leveldb](/dain/leveldb) mostly in single thread, but a good performance boost is visible in multi-thread environment.
+Maintaining performance: Some perfomence loss is expected over [/dain/leveldb](/dain/leveldb) mostly in single thread, but a good performance boost is visible in multi-thread environment.
 
